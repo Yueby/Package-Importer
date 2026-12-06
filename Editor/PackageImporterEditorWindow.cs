@@ -16,7 +16,7 @@ namespace Yueby.PackageImporter
         private PackageImporterData _packageImporterData;
         private ReorderableListDroppable _reorderableList;
 
-        [MenuItem("Tools/YuebyTools/Package Importer")]
+        [MenuItem("Tools/YuebyTools/Utils/Package Importer", false, 43)]
         public static void ShowWindow()
         {
             _window = GetWindow<PackageImporterEditorWindow>();
